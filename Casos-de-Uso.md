@@ -22,7 +22,7 @@
 | 1. Registrar los datos entrada |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos.  |
 | | 4. Validar que el valor de número de piso este entre 1 y 20.|
-| | 5. Validar que el numero de apartamento sea valido. |
+| | 5. Validar que el numero de apartamento sea entre 01 y 10. |
 | | 6. Validar que el valor del apartamento sea $150 millones, $180 millones o $200 millones. |
 | | 7. Generar el mensaje de creación de la venta. |
 
