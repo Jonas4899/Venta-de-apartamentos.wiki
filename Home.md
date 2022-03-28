@@ -1,4 +1,3 @@
-Welcome to the Venta-de-apartamentos wiki!
 # **Proyecto venta de apartamentos**
 
 ***
