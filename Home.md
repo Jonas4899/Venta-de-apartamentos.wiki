@@ -9,5 +9,5 @@ Aplicación para la venta de apartamentos en una inmobiliaria, de un edificio de
 * $200’000.000 millones de pesos
 
 | Requerimientos | Version |
-|-----|---|
+|---|---|
 | JDK |1.8 o superior|
