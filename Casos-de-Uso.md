@@ -1,3 +1,5 @@
+## Listado general de casos de uso
+
 | Campo| Información|
 | -----| ---- |
 | Autor | Jonas4899 - 28/03/2022 |
@@ -13,6 +15,8 @@
 
 ***
 
+## Flujo
+
 | Actor | Sistema|
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
@@ -21,3 +25,14 @@
 | | 5. Validar la fecha de cita sea mayor a hoy|
 | | 6. Validar el tipo de fecha según la edad del paciente|
 | | 7. Generar el mensaje de creación de la cita. |
+
+***
+
+## Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+| 3. Los datos no son vacíos | 3.1. No almaceno  |
+|  | 3.2. Mensaje en pantalla "Datos vacíos"|
+|  | 3.3. Volver a la pantalla de crear cita|
+
