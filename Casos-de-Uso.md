@@ -20,11 +20,11 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que la fecha de nacimiento menor a hoy|
-| | 5. Validar la fecha de cita sea mayor a hoy|
-| | 6. Validar el tipo de fecha según la edad del paciente|
-| | 7. Generar el mensaje de creación de la cita. |
+| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos.  |
+| | 4. Validar que el valor de número de piso este entre 1 y 20.|
+| | 5. Validar que el numero de apartamento sea valido. |
+| | 6. Validar que el valor del apartamento sea $150 millones, $180 millones o $200 millones. |
+| | 7. Generar el mensaje de creación de la venta. |
 
 ***
 
@@ -32,7 +32,7 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
+| 3. Los datos son vacíos | 3.1. No almaceno  |
 |  | 3.2. Mensaje en pantalla "Datos vacíos"|
 |  | 3.3. Volver a la pantalla de crear cita|
 
