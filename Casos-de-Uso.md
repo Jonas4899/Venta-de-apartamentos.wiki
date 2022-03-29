@@ -1,6 +1,12 @@
 ## Listado general de casos de uso
 
-| Campo| Información|
+| Código| Nombre corto | Prioridad | 
+|-------------------------|---------------|-------------------------|
+| [CU01](CU01-crear-cita) | Crear Cita.   | Alta | 
+
+***
+
+| Campo | Información|
 | -----| ---- |
 | Nombre | Crear nueva compra de apartamento |
 | Descripción | Crear una nueva compra con los siguientes datos: nombre completo del cliente, identificación del cliente, valor pagado, piso y número de apartamento, valor del apartamento ($150 millones, $180 millones, $200 millones) |
