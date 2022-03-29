@@ -1,0 +1,1 @@
+Jonathan David Salcedo Diaz - Ingeniería de sistemas / Universidad Central - **Dirigido por:** Juan David Ramírez Marín
