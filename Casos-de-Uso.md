@@ -32,9 +32,15 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos son vacíos | 3.1. No almaceno  |
+| 3. Los datos son vacíos | 3.1. No almacenar venta |
 |  | 3.2. Mensaje en pantalla "Faltan datos" |
 |  | 3.3. Volver a la pantalla de crear venta |
-| 4. El valor de número de piso es fuera de rango| 4.1. No almaceno  |
+| 4. El valor de número de piso esta fuera de rango| 4.1. No almacenar venta |
 |  | 4.2. Mensaje en pantalla "El número de piso debe ser entre 1 y 24" |
 |  | 4.3. Volver a la pantalla de crear venta |
+| 5. El valor de número de apartamento esta fuera de rango | 5.1. No almacenar venta |
+|  | 5.2. Mensaje en pantalla "El número de apartamento debe ser entre 1 y 10" |
+|  | 5.3. Volver a la pantalla de crear venta |
+| 6. El valor del precio del apartamento no coincide con ninguna de las opciones | 6.1. No almacenar venta |
+|  | 6.2. Mensaje en pantalla "El precio del apartamento debe ser: $150 millones, $180 millones o $200 millones." |
+|  | 6.3. Volver a la pantalla de crear venta |
