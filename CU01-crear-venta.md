@@ -3,7 +3,7 @@
 | Campo | Información|
 | -----| ---- |
 | Nombre | Crear nueva compra de apartamento |
-| Descripción | Crear una nueva compra con los siguientes datos: nombre completo del cliente, identificación del cliente, valor pagado, piso y número de apartamento, valor del apartamento ($150 millones, $180 millones, $200 millones) |
+| Descripción | Crear una nueva compra con los siguientes datos: nombre completo del cliente, identificación del cliente, valor pagado, piso y número de apartamento, valor del apartamento ($150 millones, $180 millones o $200 millones) |
 | Datos entrada| nombre completo del cliente, identificación del cliente, valor pagado, piso y número de apartamento, valor del apartamento |
 | Datos salida| N/A |
 | Actor | usuario |
