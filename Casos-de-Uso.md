@@ -21,7 +21,7 @@
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos.  |
-| | 4. Validar que el valor de número de piso este entre 1 y 20.|
+| | 4. Validar que el valor de número de piso este entre 1 y 24.|
 | | 5. Validar que el numero de apartamento sea entre 01 y 10. |
 | | 6. Validar que el valor del apartamento sea $150 millones, $180 millones o $200 millones. |
 | | 7. Generar el mensaje de creación de la venta. |
@@ -33,6 +33,8 @@
 | Paso | Solución|
 | -----| ---- |
 | 3. Los datos son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de crear cita|
-
+|  | 3.2. Mensaje en pantalla "Faltan datos" |
+|  | 3.3. Volver a la pantalla de crear venta |
+| 4. El valor de número de piso es fuera de rango| 4.1. No almaceno  |
+|  | 4.2. Mensaje en pantalla "El número de piso debe ser entre 1 y 24" |
+|  | 4.3. Volver a la pantalla de crear venta |
