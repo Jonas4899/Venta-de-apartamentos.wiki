@@ -2,7 +2,6 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | Jonas4899 - 28/03/2022 |
 | Nombre | Crear nueva compra de apartamento |
 | Descripción | Crear una nueva compra con los siguientes datos: nombre completo del cliente, identificación del cliente, valor pagado, piso y número de apartamento, valor del apartamento ($150 millones, $180 millones, $200 millones) |
 | Datos entrada| nombre completo del cliente, identificación del cliente, valor pagado, piso y número de apartamento, valor del apartamento |
