@@ -8,6 +8,6 @@ Aplicación para la venta de apartamentos en una inmobiliaria, de un edificio de
 * Apartamentos de $180’000.000 millones de pesos del piso 9 al 16.
 * Apartamentos de $200’000.000 millones de pesos del piso 17 al 24.
 
-| Requerimientos | Version |
+| Software | Version |
 |---|---|
 | JDK |1.8 o superior|
