@@ -5,7 +5,7 @@
 | Nombre | Crear nueva compra de apartamento |
 | Descripción | Crear una nueva compra con los siguientes datos: nombre completo del cliente, identificación del cliente, valor pagado, piso y número de apartamento |
 | Datos entrada| Nombre completo del cliente, identificación del cliente, valor pagado, piso y número de apartamento |
-| Datos salida| Mensaje que contiene: nombre completo del cliente, número de piso, número de apartamento, valor del apartamento y saldo. |
+| Datos salida| Mensaje que contiene: Nombre completo del cliente, número de piso, número de apartamento, valor del apartamento y saldo. |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
