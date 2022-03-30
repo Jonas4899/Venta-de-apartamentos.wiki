@@ -3,9 +3,9 @@
 | Campo | Información|
 | -----| ---- |
 | Nombre | Crear nueva compra de apartamento |
-| Descripción | Crear una nueva compra con los siguientes datos: nombre completo del cliente, identificación del cliente, valor pagado, piso y número de apartamento, valor del apartamento ($150 millones, $180 millones o $200 millones) |
-| Datos entrada| nombre completo del cliente, identificación del cliente, valor pagado, piso y número de apartamento, valor del apartamento |
-| Datos salida| Mensaje de confirmación de la creación de la venta |
+| Descripción | Crear una nueva compra con los siguientes datos: nombre completo del cliente, identificación del cliente, valor pagado, piso y número de apartamento |
+| Datos entrada| nombre completo del cliente, identificación del cliente, valor pagado, piso y número de apartamento |
+| Datos salida| Mensaje que contiene: nombre completo del cliente, valor del apartamento y saldo |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
