@@ -5,7 +5,7 @@
 | Nombre | Crear nueva compra de apartamento |
 | Descripción | Crear una nueva compra con los siguientes datos: nombre completo del cliente, identificación del cliente, valor pagado, piso y número de apartamento, valor del apartamento ($150 millones, $180 millones o $200 millones) |
 | Datos entrada| nombre completo del cliente, identificación del cliente, valor pagado, piso y número de apartamento, valor del apartamento |
-| Datos salida| N/A |
+| Datos salida| Mensaje de confirmación de la creación de la venta |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
