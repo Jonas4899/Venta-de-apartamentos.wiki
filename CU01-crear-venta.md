@@ -5,7 +5,7 @@
 | Nombre | Crear nueva compra de apartamento |
 | Descripción | Crear una nueva compra con los siguientes datos: nombre completo del cliente, identificación del cliente, valor pagado, piso y número de apartamento |
 | Datos entrada| nombre completo del cliente, identificación del cliente, valor pagado, piso y número de apartamento |
-| Datos salida| Mensaje que contiene: nombre completo del cliente, valor del apartamento y saldo |
+| Datos salida| Mensaje que contiene: nombre completo del cliente, número de piso, número de apartamento, valor del apartamento y saldo. |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
@@ -20,12 +20,12 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos.  |
+| 2. Pulsar sobre botón "Guardar"| 3. Validar que los datos no estén vacíos.  |
 | | 4. Validar que el valor de número de piso este entre 1 y 24.|
 | | 5. Validar que el numero de apartamento sea entre 01 y 10. |
 | | 6. Definir el valor del apartamento según el piso en el que se encuentre. Si el piso esta entre 1 y 8, el valor será $150 millones. Si el piso esta entre 9 y 16, el valor será $180 millones. Si el piso esta entre 17 y 24, el valor será $200 millones. |
 | | 7. Calcular saldo a partir del valor del apartamento y el valor pagado por el cliente. |
-| | 8. Mensaje que contiene: nombre completo del cliente, valor del apartamento y saldo |
+| | 8. Mensaje que contiene: nombre completo del cliente, número de piso, número de apartamento, valor del apartamento y saldo |
 
 ***
 
