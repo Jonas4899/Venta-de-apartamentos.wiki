@@ -23,8 +23,9 @@
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos.  |
 | | 4. Validar que el valor de número de piso este entre 1 y 24.|
 | | 5. Validar que el numero de apartamento sea entre 01 y 10. |
-| | 6. Validar que el valor del apartamento sea $150 millones, $180 millones o $200 millones. |
-| | 7. Generar el mensaje de creación de la venta. |
+| | 6. Definir el valor del apartamento según el piso en el que se encuentre. Si el piso esta entre 1 y 8, el valor será $150 millones. Si el piso esta entre 9 y 16, el valor será $180 millones. Si el piso esta entre 17 y 24, el valor será $200 millones. |
+| | 7. Calcular saldo a partir del valor del apartamento y el valor pagado por el cliente. |
+| | 8. Mensaje que contiene: nombre completo del cliente, valor del apartamento y saldo |
 
 ***
 
@@ -41,6 +42,3 @@
 | 5. El valor de número de apartamento esta fuera de rango | 5.1. No almacenar venta |
 |  | 5.2. Mensaje en pantalla "El número de apartamento debe ser entre 1 y 10" |
 |  | 5.3. Volver a la pantalla de crear venta |
-| 6. El valor del precio del apartamento no coincide con ninguna de las opciones | 6.1. No almacenar venta |
-|  | 6.2. Mensaje en pantalla "El precio del apartamento debe ser: $150 millones, $180 millones o $200 millones." |
-|  | 6.3. Volver a la pantalla de crear venta |
