@@ -1,1 +1,1 @@
-![Visual_Paradigm_AxmapVmqJF](https://user-images.githubusercontent.com/79616003/160930394-38eea763-1df7-4514-903c-9a0ac5835516.png)
+![ShareX_FBtYxA6pEZ](https://user-images.githubusercontent.com/79616003/161454644-aaa0b8f1-b866-438b-8546-d2cb47cfe0b6.png)
