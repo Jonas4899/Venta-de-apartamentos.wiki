@@ -33,5 +33,5 @@
 | 3. Los datos son vacíos | 3.1. No almacenar venta |
 |  | 3.2. Mensaje en pantalla "Datos vacíos." |
 |  | 3.3. Volver a la pantalla de crear venta |
-| 4. El valor registrado no coincide con ninguna venta. | 4.1. Mensaje en pantalla "El número de piso debe ser entre 1 y 24". |
+| 4. El valor registrado no coincide con ninguna venta. | 4.1. Mensaje en pantalla "No se ha encontrado venta asociada a la identificación ingresada". |
 |  | 4.3. Volver a la pantalla de inicio. |
