@@ -4,4 +4,4 @@
 |-------------------------|---------------|-------------------------|
 | [CU01](CU01-crear-venta) | Crear venta.   | Alta | 
 | [CU02](CU02-Consultar-venta) | Consultar venta.   | Alta | 
-| [CU03](CU03-crear-venta) | Actualizar datos. | Alta | 
+| [CU03](CU03-Actualizar-datos) | Actualizar datos. | Alta | 
