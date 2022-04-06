@@ -3,3 +3,5 @@
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
 | [CU01](CU01-crear-venta) | Crear venta.   | Alta | 
+| [CU02](CU02-crear-venta) | Consultar venta.   | Alta | 
+| [CU03](CU03-crear-venta) | Actualizar datos. | Alta | 
