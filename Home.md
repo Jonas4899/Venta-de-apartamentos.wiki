@@ -10,6 +10,7 @@ Aplicación para la venta de apartamentos en una inmobiliaria, de un edificio de
 
 ## Requerimientos de software
 
-| Software | Version |
+| Software / librerias | Version |
 |---|---|
 | JDK |1.8 o superior|
+| GestorArchivos | 1.0 |
