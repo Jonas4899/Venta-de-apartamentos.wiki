@@ -7,7 +7,7 @@
 | Datos entrada| Número de identificación |
 | Datos salida| Mensaje que contiene: Nombre completo del cliente, número de piso, número de apartamento, valor del apartamento, valor pagado y el saldo. |
 | Actor | usuario |
-| Requerimiento  base  | RQ02 |
+| Requerimiento  base  | RQ01 |
 | Precondiciones  | N/A |
 | Postcondiciones | N/A |
 | Mockup| ![consultar](https://user-images.githubusercontent.com/79616003/162097274-ed55bd77-9423-4a52-803e-04625a216a9e.png) |
