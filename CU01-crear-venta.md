@@ -24,8 +24,9 @@
 | | 4. Validar que el valor de número de piso este entre 1 y 24.|
 | | 5. Validar que el numero de apartamento sea entre 01 y 10. |
 | | 6. Definir el valor del apartamento según el piso en el que se encuentre. Si el piso esta entre 1 y 8, el valor será $150 millones. Si el piso esta entre 9 y 16, el valor será $180 millones. Si el piso esta entre 17 y 24, el valor será $200 millones. |
-| | 7. Calcular saldo a partir del valor del apartamento y el valor pagado por el cliente. |
-| | 8. Mensaje que contiene: nombre completo del cliente, número de piso, número de apartamento, valor del apartamento y saldo |
+| | 7. Validar que la cuota inicial sea superior o igual al 10% del valor total del apartamento escogido. |
+| | 8. Calcular saldo a partir del valor del apartamento y el valor pagado por el cliente. |
+| | 9. Mensaje que contiene: nombre completo del cliente, número de piso, número de apartamento, valor del apartamento y saldo |
 
 ***
 
@@ -41,4 +42,7 @@
 |  | 4.3. Volver a la pantalla de crear venta |
 | 5. El valor de número de apartamento esta fuera de rango | 5.1. No almacenar venta |
 |  | 5.2. Mensaje en pantalla "El número de apartamento debe ser entre 1 y 10" |
+|  | 5.3. Volver a la pantalla de crear venta |
+| 7. La cuota inicial no es superior o igual al 10% del valor total del apartamento | 5.1. No almacenar venta |
+|  | 5.2. Mensaje en pantalla "La cuota inicial debe ser superior o igual al 10% del valor total del apartamento." |
 |  | 5.3. Volver a la pantalla de crear venta |
