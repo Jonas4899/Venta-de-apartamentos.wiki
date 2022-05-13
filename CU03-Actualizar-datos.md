@@ -7,7 +7,7 @@
 | Datos entrada| Número de identificación, Nombre completo (opcional), valor pagado (opcional), número de piso (opcional), número de apartamento (opcional) |
 | Datos salida| Mensaje de confirmación de actualización de la venta. |
 | Actor | usuario |
-| Requerimiento  base  | RQ03 |
+| Requerimiento  base  | RQ02 |
 | Precondiciones  | N/A |
 | Postcondiciones | N/A |
 | Mockup| ![consultar](https://user-images.githubusercontent.com/79616003/162097218-9a886325-ccc5-43b1-89fb-d74f7ef60302.png)![actualizar_venta](https://user-images.githubusercontent.com/79616003/162097107-6cb71442-ac9b-4f43-8675-569c1d4404dc.png) |
