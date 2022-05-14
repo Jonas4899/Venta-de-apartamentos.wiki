@@ -2,7 +2,7 @@
 
 | Campo | Información|
 | -----| ---- |
-| Nombre |  |
+| Nombre | Almacenar ventas. |
 | Descripción |  |
 | Datos entrada|  |
 | Datos salida|  |
