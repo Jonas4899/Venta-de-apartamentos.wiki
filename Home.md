@@ -8,9 +8,11 @@ Aplicación para la venta de apartamentos en una inmobiliaria, de un edificio de
 * Apartamentos de $180’000.000 millones de pesos del piso 9 al 16.
 * Apartamentos de $200’000.000 millones de pesos del piso 17 al 24.
 
+La cuota inicial para apartar un apartamento corresponde al 10% del valor total del apartamento. La aplicación lleva control sobre el estado de la compra los cuales pueden ser: disponible, en proceso y comprado. 
+
 ## Requerimientos de software
 
-| Software / librerias | Version |
+| Software / librerías | Versión |
 |---|---|
 | JDK |1.8 o superior|
 | GestorArchivos | 1.0 |
