@@ -5,7 +5,7 @@
 | Nombre | Consultar información de una venta |
 | Descripción | Consultar la información de una venta requiriendo obligatoriamente: Número de identificación |
 | Datos entrada| Número de identificación |
-| Datos salida| Mensaje que contiene: Nombre completo del cliente, número de piso, número de apartamento, valor del apartamento, valor pagado y el saldo. |
+| Datos salida| Mensaje que contiene: Nombre completo del cliente, número de piso, número de apartamento, valor del apartamento, valor pagado, el saldo restante y el estado de la compra. |
 | Actor | usuario |
 | Requerimiento  base  | RQ01 |
 | Precondiciones  | N/A |
@@ -22,7 +22,7 @@
 | 1. Registrar los datos entrada |  |
 | 2. Pulsar sobre botón "Consultar"| 3. Validar que los datos no estén vacíos. |
 | | 4. Buscar la venta que coincida con el valor registrado por el usuario. |
-| | 5. Mensaje que contiene: Nombre completo del cliente, número de piso, número de apartamento, valor del apartamento, valor pagado y el saldo. |
+| | 5. Mensaje que contiene: Nombre completo del cliente, número de piso, número de apartamento, valor del apartamento, valor pagado, el saldo restante y el estado de la compra. |
 
 ***
 
