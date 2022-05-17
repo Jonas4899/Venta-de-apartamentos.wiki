@@ -18,7 +18,7 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Registrar una venta. | 2. Validar que todas las ventas tengan un apartamento diferente. |
+| 1. Registrar una venta. | 2. Validar que las nuevas ventas registradas contengan un apartamento diferente a las ya existentes. |
 | | 3. Guardar la lista de ventas. |
 ***
 
@@ -26,4 +26,5 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 2.  | |
+| 2. El apartamento coincide en 2 ventas diferentes. | 2.1 No guardar la nueva venta registradas. |
+| | 2.2 Mostrar mensaje en pantalla "El apartamento ya ha sido apartado anteriormente." |
