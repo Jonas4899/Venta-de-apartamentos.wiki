@@ -3,7 +3,7 @@
 | Campo | Información|
 | -----| ---- |
 | Nombre | Crear nueva compra de apartamento |
-| Descripción | Crear una nueva compra requiriendo obligatoriamente los siguientes datos: Nombre completo del cliente, identificación, cuota inicial (al menos el 10% del valor total del apartamento deseado), piso y número de apartamento |
+| Descripción | Crear una nueva compra requiriendo obligatoriamente los siguientes datos: Nombre completo del cliente, tipo y número de identificación, cuota inicial (al menos el 10% del valor total del apartamento deseado), piso y número de apartamento |
 | Datos entrada| Nombre completo del cliente, identificación del cliente, valor pagado, piso y número de apartamento |
 | Datos salida| Tabla que contiene: Nombre completo del cliente, número de piso, número de apartamento, valor del apartamento y saldo restante. |
 | Actor | usuario |
