@@ -26,7 +26,8 @@
 | 6. Registrar los datos que se deseen actualizar. | |
 | 7. Pulsar el botón guardar. | 8. Validar que los datos no estén vacíos. |
 | | 9. Actualizar los datos en la venta. |
-| | 10. Mensaje de confirmación de actualización de la venta. |
+| | 10. Si el saldo restante es igual a cero, el apartamento tendrá un estado de "vendido". |
+| | 11. Mensaje de confirmación de actualización de la venta. |
 
 ***
 
