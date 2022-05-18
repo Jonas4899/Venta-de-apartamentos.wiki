@@ -26,8 +26,9 @@
 | 6. Registrar los datos que se deseen actualizar. | |
 | 7. Pulsar el botón guardar. | 8. Validar que los datos no estén vacíos. |
 | | 9. Actualizar los datos en la venta. |
-| | 10. Si el saldo restante es igual a cero, el apartamento tendrá un estado de "vendido". |
-| | 11. Mensaje de confirmación de actualización de la venta. |
+| | 10. Validar que el piso y número de apartamento sean diferentes en comparación a las demás ventas. |
+| | 11. Si el saldo restante es igual a cero, cambiar el estado de la venta a "vendido". |
+| | 12. Mensaje de confirmación de actualización de la venta. |
 
 ***
 
@@ -41,3 +42,5 @@
 |  | 4.3. Volver a la pantalla de inicio. |
 | 8. Los datos son vacíos | 8.1 Mensaje en pantalla "Datos vacíos." |
 | | 8.2 Volver a la pantalla de inicio. |
+| 10. El piso y número de apartamento coinciden con otra venta. | 10.1 Mensaje en pantalla "El apartamento escogido pertenece a otra venta." |
+| | 10.2 Volver a la pantalla de modificación de datos de la venta. |
