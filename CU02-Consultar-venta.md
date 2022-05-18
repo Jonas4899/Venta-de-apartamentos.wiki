@@ -5,7 +5,7 @@
 | Nombre | Consultar información de una venta |
 | Descripción | Consultar la información de una venta requiriendo obligatoriamente: Número de identificación |
 | Datos entrada| Número de identificación |
-| Datos salida| Mensaje que contiene: Nombre completo del cliente, número de piso, número de apartamento, valor del apartamento, valor pagado, el saldo restante y el estado de la compra. |
+| Datos salida| Tabla que contiene: Nombre completo del cliente, número de piso, número de apartamento, valor del apartamento, valor pagado, el saldo restante y el estado de la compra. |
 | Actor | usuario |
 | Requerimiento  base  | RQ01 |
 | Precondiciones  | N/A |
