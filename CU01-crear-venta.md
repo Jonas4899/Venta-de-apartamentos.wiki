@@ -26,7 +26,7 @@
 | | 6. Definir el valor del apartamento según el piso en el que se encuentre. Si el piso esta entre 1 y 8, el valor será $150 millones. Si el piso esta entre 9 y 16, el valor será $180 millones. Si el piso esta entre 17 y 24, el valor será $200 millones. |
 | | 7. Validar que la cuota inicial sea superior o igual al 10% del valor total del apartamento escogido. |
 | | 8. Calcular saldo a partir del valor del apartamento y el valor pagado por el cliente. |
-| | 9. Mensaje que contiene: nombre completo del cliente, número de piso, número de apartamento, valor del apartamento y saldo |
+| | 9. Mensaje de confirmación de la creación de la venta. |
 
 ***
 
