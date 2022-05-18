@@ -5,7 +5,7 @@
 | Nombre | Crear nueva compra de apartamento |
 | Descripción | Crear una nueva compra requiriendo obligatoriamente los siguientes datos: Nombre completo del cliente, tipo y número de identificación, cuota inicial (al menos el 10% del valor total del apartamento deseado), piso y número de apartamento |
 | Datos entrada| Nombre completo del cliente, tipo y número de identificación del cliente, valor pagado, piso y número de apartamento |
-| Datos salida| Tabla que contiene: Nombre completo del cliente, número de piso, número de apartamento, valor del apartamento y saldo restante. |
+| Datos salida| Mensaje de confirmación de la creación de la venta. |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
