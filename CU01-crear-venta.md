@@ -11,7 +11,7 @@
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup| ![mockup final](https://user-images.githubusercontent.com/79616003/160934676-74b297f2-af08-4fe9-96bc-0ec74806eae8.png) |
-| Autor | Jonathan David Salcedo Diaz - 28/03/2022 |
+| Autor | Jonathan David Salcedo Diaz - 18/05/2022 |
 
 ***
 
