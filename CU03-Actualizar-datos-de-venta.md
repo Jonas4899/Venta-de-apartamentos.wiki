@@ -2,7 +2,7 @@
 
 | Campo | Información|
 | -----| ---- |
-| Nombre | Actualizar datos de una venta |
+| Nombre | Actualizar datos de venta |
 | Descripción | Actualizar los datos asociados a una venta. Primero se pide obligatoriamente: Número de identificación. Posteriormente el usuario podrá modificar opcionalmente los siguientes datos: Nombre completo, valor pagado, Número de piso y apartamento. |
 | Datos entrada| Número de identificación, Nombre completo (opcional), valor pagado (opcional), número de piso (opcional), número de apartamento (opcional) |
 | Datos salida| Mensaje de confirmación de actualización de la venta. |
