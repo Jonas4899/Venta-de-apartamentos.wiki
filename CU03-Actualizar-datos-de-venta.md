@@ -27,7 +27,7 @@
 | 7. Pulsar el botón guardar. | 8. Validar que los datos no estén vacíos. |
 | | 9. Actualizar los datos en la venta. |
 | | 10. Validar que el piso y número de apartamento sean diferentes en comparación a las demás ventas. |
-| | 11. Si el saldo restante es igual a cero, cambiar el estado de la venta a "vendido". |
+| | 11. Si el saldo restante es igual a cero, cambiar el estado de la venta a "comprado". |
 | | 12. Mensaje de confirmación de actualización de la venta. |
 
 ***
