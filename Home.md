@@ -16,4 +16,4 @@ La cuota inicial para apartar un apartamento corresponde al 10% del valor total 
 |---|---|
 | JDK | 1.8 o superior |
 | JUnit | 4.0 |
-| GestorArchivos | 2.0 |
+| GestorArchivos | 1.0 |
