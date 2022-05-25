@@ -10,7 +10,7 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![mockup final](https://user-images.githubusercontent.com/79616003/160934676-74b297f2-af08-4fe9-96bc-0ec74806eae8.png) |
+| Mockup| ![ventana_crear](https://user-images.githubusercontent.com/79616003/170363853-ee97e35d-ff7a-4703-b9ad-9f2d2dbb136c.png) |
 | Autor | Jonathan David Salcedo Diaz - 18/05/2022 |
 
 ***
