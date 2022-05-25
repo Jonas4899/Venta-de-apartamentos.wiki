@@ -22,8 +22,7 @@
 | 1. Registrar los datos entrada |  |
 | 2. Pulsar sobre botón "Consultar"| 3. Validar que los datos no estén vacíos. |
 | | 4. Buscar la venta que coincida con la identificación registrada por el usuario. |
-| | 5. Si la identificación registrada corresponde a más de una venta, preguntar al usuario cual venta específicamente desea consultar. |
-| | 6. Mostar tabla que contiene: Nombre completo del cliente, número de piso, número de apartamento, valor del apartamento, valor pagado, el saldo restante y el estado de la compra. |
+| | 5. Mostar tabla que contiene: Nombre completo del cliente, número de piso, número de apartamento, valor del apartamento, valor pagado, el saldo restante y el estado de la compra. |
 
 ***
 
